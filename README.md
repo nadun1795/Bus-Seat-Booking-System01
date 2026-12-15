@@ -6,7 +6,7 @@ User-Friendly Interface: Simple and intuitive design focused on ease of use.
 QR Code Ticketing: Users receive a QR code linked to their email address, which can be used as a digital seat ticket
 QR Code Scanning: Bus operators can easily scan QR codes to verify tickets.
 
-Technologies Used
+Technologies Used :
 HTML5
 CSS3
 JavaScript
